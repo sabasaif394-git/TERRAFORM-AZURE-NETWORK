@@ -24,5 +24,8 @@ This repository contains the Terraform code to provision a secure network founda
         office_ip_range = "203.0.113.0/24" # Replace with actual office IP
         resource_group_name = "rg-relex-test"
     
-3. Apply the configuration:
+3.Plan the deployment (safety check): always verify changes before applying:
+   ```terraform plan```
+
+4. Apply the configuration:
     ```terraform apply```
